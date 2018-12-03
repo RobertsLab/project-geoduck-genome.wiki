@@ -1,6 +1,18 @@
 #### BGI Sequencing
 
-Project title: F15FTSUSAT0328_PANwalD
+#### Sample collection and DNA preparations were performed by members of [the Roberts Lab.]( http://robertslab.info)
+
+#### Sequencing and draft genome assembly performed by Beijing Genomics Institute (BGI).
+---
+##### Sequencing Details
+BGI Contract F15FTSUSAT0328
+- Sequencing & Assembly
+- 100x coverage
+- HiSeq4000
+- Library paired-end insert sizes (bp): 300, 500, 800
+- Library mate-pair insert sizes (bp): 2000, 5000, 10000
+- Sequencing: PE150, PE50
+
 
 Assembly:
 
