@@ -1,5 +1,6 @@
 #### BGI Sequencing
 
+Project title: F15FTSUSAT0328_PANwalD
 
 Assembly:
 
